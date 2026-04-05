@@ -12,7 +12,7 @@ We model MoE token routing as a congestion game and track the effective congesti
 ## Repository structure
 
 ```
-src/                  Core MFG solver library
+moe/                  Core MFG solver library
   params.py           MoE-MFG parameter definitions
   solver.py           Policy iteration solver
   theory.py           Analytical formulas (anti-concentration, gamma_c)
@@ -38,6 +38,8 @@ results/              Cached experiment outputs (JSON)
   exp12_quality_robustness.json  Quality estimator robustness (Figure 2)
   exp8_effective_congestion.json Decomposition (Table 5)
   exp9_per_token_analysis.json   Continuation spread + multi-type
+  exp4_scaled_validation.json    Intermediate data for exp8/exp9
+  exp3b_multi_model.json         Cross-architecture scope (Table 6)
   synthetic_recovery.json        Identification validation
   k_type_ablation.json           K=2,4,8 cluster count robustness
 
@@ -78,7 +80,7 @@ python experiments/aws_quality_robustness.py
 python -m experiments.exp10b_cluster_baselines
 ```
 
-GPU scripts (`aws_*.py`) are standalone and do not import from `src/`. They can be run directly on any machine with PyTorch and Transformers installed.
+GPU scripts (`aws_*.py`) are standalone and do not import from `moe/`. They can be run directly on any machine with PyTorch and Transformers installed.
 
 ### Generating figures
 

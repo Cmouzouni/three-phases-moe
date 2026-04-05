@@ -1,0 +1,44 @@
+[
+  {
+    "model": "google/switch-base-8",
+    "M": 8,
+    "total_tokens": 173,
+    "n_router_layers": 12,
+    "enc_mean_l1": 0.24324895460340476,
+    "enc_std_l1": 0.07712666622696626,
+    "dec_mean_l1": 0.4580646968569611,
+    "dec_std_l1": 0.10602265043172689,
+    "all_mean_l1": 0.3506568257301829,
+    "all_std_l1": 0.14188415452020567,
+    "n_enc_layers": 6,
+    "n_dec_layers": 6
+  },
+  {
+    "model": "google/switch-base-16",
+    "M": 16,
+    "total_tokens": 173,
+    "n_router_layers": 12,
+    "enc_mean_l1": 0.3012447679679185,
+    "enc_std_l1": 0.07420662972401518,
+    "dec_mean_l1": 0.6719368933499271,
+    "dec_std_l1": 0.2514699121788343,
+    "all_mean_l1": 0.48659083065892283,
+    "all_std_l1": 0.2621545980298106,
+    "n_enc_layers": 6,
+    "n_dec_layers": 6
+  },
+  {
+    "model": "google/switch-base-32",
+    "M": 32,
+    "total_tokens": 173,
+    "n_router_layers": 12,
+    "enc_mean_l1": 0.47059898030077446,
+    "enc_std_l1": 0.11497969890845866,
+    "dec_mean_l1": 1.0463079494789513,
+    "dec_std_l1": 0.3485613548004341,
+    "all_mean_l1": 0.758453464889863,
+    "all_std_l1": 0.3875795130147448,
+    "n_enc_layers": 6,
+    "n_dec_layers": 6
+  }
+]

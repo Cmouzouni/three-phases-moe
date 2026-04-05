@@ -26,8 +26,8 @@ from sklearn.cluster import KMeans
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from src.params import MoEMFGParams
-from src.solver import solve_moe_mfg
+from moe.params import MoEMFGParams
+from moe.solver import solve_moe_mfg
 
 RESULTS_DIR = Path(__file__).parent.parent / "results"
 MODEL_NAME = "allenai/OLMoE-1B-7B-0924"

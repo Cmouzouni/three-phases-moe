@@ -15,9 +15,9 @@ from scipy.special import softmax as scipy_softmax
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from src.params import MoEMFGParams
-from src.solver import solve_moe_mfg
-from src.theory import gamma_c, expert_quality_spread
+from moe.params import MoEMFGParams
+from moe.solver import solve_moe_mfg
+from moe.theory import gamma_c, expert_quality_spread
 
 RESULTS_DIR = Path(__file__).parent.parent / "results"
 MODEL_NAME = "allenai/OLMoE-1B-7B-0924"
