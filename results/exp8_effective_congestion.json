@@ -1,0 +1,120 @@
+{
+  "model": "OLMoE-1B-7B",
+  "alpha_config": 0.01,
+  "N_train": 4096,
+  "gamma_explicit": 40.96,
+  "per_layer": [
+    {
+      "layer": 0,
+      "gamma_fitted": 26.165046987488207,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -14.794953012511794,
+      "l1": 0.11972325641648437
+    },
+    {
+      "layer": 1,
+      "gamma_fitted": 44.21499907374487,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": 3.2549990737448695,
+      "l1": 0.07401313473086532
+    },
+    {
+      "layer": 2,
+      "gamma_fitted": 17.653687843987246,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -23.306312156012755,
+      "l1": 0.08977487996569627
+    },
+    {
+      "layer": 3,
+      "gamma_fitted": 50.41173510902629,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": 9.451735109026288,
+      "l1": 0.12527122352781714
+    },
+    {
+      "layer": 4,
+      "gamma_fitted": 6.182145760683029,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -34.77785423931697,
+      "l1": 0.09752921480731133
+    },
+    {
+      "layer": 5,
+      "gamma_fitted": 4.171124612056516,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -36.788875387943484,
+      "l1": 0.09652951575919835
+    },
+    {
+      "layer": 6,
+      "gamma_fitted": 3.2086999973704504,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -37.75130000262955,
+      "l1": 0.11487290009741966
+    },
+    {
+      "layer": 7,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.16719478115538114
+    },
+    {
+      "layer": 8,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.20759247329545483
+    },
+    {
+      "layer": 9,
+      "gamma_fitted": 57.476944248353526,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": 16.516944248353525,
+      "l1": 0.19094436261042513
+    },
+    {
+      "layer": 10,
+      "gamma_fitted": 65.53234307415897,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": 24.572343074158972,
+      "l1": 0.19952576424970703
+    },
+    {
+      "layer": 11,
+      "gamma_fitted": 13.580363428809749,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -27.379636571190254,
+      "l1": 0.20366920059501867
+    },
+    {
+      "layer": 12,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.22534850681840773
+    },
+    {
+      "layer": 13,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.24696772546838405
+    },
+    {
+      "layer": 14,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.22121552620345866
+    },
+    {
+      "layer": 15,
+      "gamma_fitted": 0.01,
+      "gamma_explicit": 40.96,
+      "gamma_implicit": -40.95,
+      "l1": 0.25497752604764246
+    }
+  ]
+}

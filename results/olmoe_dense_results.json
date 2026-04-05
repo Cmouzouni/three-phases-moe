@@ -1,0 +1,136 @@
+{
+  "dense_0924": [
+    {
+      "revision": "step15000-tokens62B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 23.042571263058136,
+      "avg_B0": 3.5075859650969505,
+      "avg_entropy": 0.9544051948934187,
+      "avg_maxvio": 3.1075032129883766,
+      "avg_gamma_c": 3.5632619327969026,
+      "layers_above_gc": 13
+    },
+    {
+      "revision": "step20000-tokens83B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 31.42447792404703,
+      "avg_B0": 3.343795545399189,
+      "avg_entropy": 0.962350037356211,
+      "avg_maxvio": 2.886551097035408,
+      "avg_gamma_c": 3.3968716651674304,
+      "layers_above_gc": 13
+    },
+    {
+      "revision": "step30000-tokens125B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 36.354878377902516,
+      "avg_B0": 2.9829320572316647,
+      "avg_entropy": 0.9696138786831933,
+      "avg_maxvio": 2.8238505870103836,
+      "avg_gamma_c": 3.030280185124231,
+      "layers_above_gc": 12
+    },
+    {
+      "revision": "step35000-tokens146B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 41.358817403430415,
+      "avg_B0": 2.926680151373148,
+      "avg_entropy": 0.9704111150101835,
+      "avg_maxvio": 2.83198881149292,
+      "avg_gamma_c": 2.9731353918711343,
+      "layers_above_gc": 12
+    },
+    {
+      "revision": "step40000-tokens167B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 38.83449832729491,
+      "avg_B0": 2.736375331878662,
+      "avg_entropy": 0.9713085276483293,
+      "avg_maxvio": 2.830607235431671,
+      "avg_gamma_c": 2.7798098609561013,
+      "layers_above_gc": 12
+    },
+    {
+      "revision": "step45000-tokens188B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 37.707770716518894,
+      "avg_B0": 2.6894269846379757,
+      "avg_entropy": 0.9711601890289883,
+      "avg_maxvio": 2.879531867802143,
+      "avg_gamma_c": 2.732116301854451,
+      "layers_above_gc": 12
+    }
+  ],
+  "anneal_0125": [
+    {
+      "revision": "stage2-ingredient1-step10000-tokens42B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 9.410231025098703,
+      "avg_B0": 2.218593291938305,
+      "avg_entropy": 0.9735726613320788,
+      "avg_maxvio": 2.561958722770214,
+      "avg_gamma_c": 2.2538090584770076,
+      "layers_above_gc": 10
+    },
+    {
+      "revision": "stage2-ingredient1-step15000-tokens63B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 10.07898327145722,
+      "avg_B0": 2.2048644050955772,
+      "avg_entropy": 0.9735555024796834,
+      "avg_maxvio": 2.576204374432564,
+      "avg_gamma_c": 2.2398622527955068,
+      "layers_above_gc": 11
+    },
+    {
+      "revision": "stage2-ingredient1-step20000-tokens84B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 10.219208138050195,
+      "avg_B0": 2.1820391789078712,
+      "avg_entropy": 0.9737293590248461,
+      "avg_maxvio": 2.5774324238300323,
+      "avg_gamma_c": 2.2166747214302185,
+      "layers_above_gc": 11
+    },
+    {
+      "revision": "stage2-ingredient1-step23842-tokens101B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 10.483651576496136,
+      "avg_B0": 2.18402898311615,
+      "avg_entropy": 0.973709409037346,
+      "avg_maxvio": 2.5776857510209084,
+      "avg_gamma_c": 2.2186961098322793,
+      "layers_above_gc": 11
+    },
+    {
+      "revision": "stage2-ingredient1-step5000-tokens21B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 10.775298817177859,
+      "avg_B0": 2.2114097848534584,
+      "avg_entropy": 0.9737143141258675,
+      "avg_maxvio": 2.559389941394329,
+      "avg_gamma_c": 2.24651152747018,
+      "layers_above_gc": 11
+    },
+    {
+      "revision": "stage2-ingredient2-step10000-tokens42B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 10.629475196836998,
+      "avg_B0": 2.205061435699463,
+      "avg_entropy": 0.9738241178824997,
+      "avg_maxvio": 2.53754610568285,
+      "avg_gamma_c": 2.240062410869296,
+      "layers_above_gc": 11
+    },
+    {
+      "revision": "stage2-ingredient2-step15000-tokens63B",
+      "n_tokens": 343,
+      "avg_gamma_eff": 9.487560859357822,
+      "avg_B0": 2.1794598177075386,
+      "avg_entropy": 0.9738259237003337,
+      "avg_maxvio": 2.5553023740649223,
+      "avg_gamma_c": 2.214054417988611,
+      "layers_above_gc": 11
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "model": "allenai/OLMoE-1B-7B-0924",
+  "total_tokens": 301,
+  "n_texts": 20,
+  "K_types": 4,
+  "epsilon_results": [
+    {
+      "layer": 0,
+      "epsilon": 0.6108362674713135,
+      "epsilon_over_lambda": 0.6108362674713135,
+      "bound": 1.221672534942627,
+      "l1_observed": 0.07401313473086532,
+      "bound_to_l1_ratio": 16.506158526929127,
+      "n_groups": 36
+    },
+    {
+      "layer": 1,
+      "epsilon": 1.5790181159973145,
+      "epsilon_over_lambda": 1.5790181159973145,
+      "bound": 3.158036231994629,
+      "l1_observed": 0.08977487996569627,
+      "bound_to_l1_ratio": 35.177281587024574,
+      "n_groups": 36
+    },
+    {
+      "layer": 2,
+      "epsilon": 0.8741063475608826,
+      "epsilon_over_lambda": 0.8741063475608826,
+      "bound": 1.7482126951217651,
+      "l1_observed": 0.12527122352781714,
+      "bound_to_l1_ratio": 13.955421252300336,
+      "n_groups": 37
+    },
+    {
+      "layer": 3,
+      "epsilon": 0.9734922051429749,
+      "epsilon_over_lambda": 0.9734922051429749,
+      "bound": 1.9469844102859497,
+      "l1_observed": 0.09752921480731133,
+      "bound_to_l1_ratio": 19.963089153671653,
+      "n_groups": 35
+    },
+    {
+      "layer": 4,
+      "epsilon": 0.6397815942764282,
+      "epsilon_over_lambda": 0.6397815942764282,
+      "bound": 1.2795631885528564,
+      "l1_observed": 0.09652951575919835,
+      "bound_to_l1_ratio": 13.255667745654533,
+      "n_groups": 28
+    },
+    {
+      "layer": 5,
+      "epsilon": 0.57645583152771,
+      "epsilon_over_lambda": 0.57645583152771,
+      "bound": 1.15291166305542,
+      "l1_observed": 0.11487290009741966,
+      "bound_to_l1_ratio": 10.036411216898644,
+      "n_groups": 24
+    },
+    {
+      "layer": 6,
+      "epsilon": 0.644066572189331,
+      "epsilon_over_lambda": 0.644066572189331,
+      "bound": 1.288133144378662,
+      "l1_observed": 0.16719478115538114,
+      "bound_to_l1_ratio": 7.704386078782841,
+      "n_groups": 31
+    },
+    {
+      "layer": 7,
+      "epsilon": 1.2720450162887573,
+      "epsilon_over_lambda": 1.2720450162887573,
+      "bound": 2.5440900325775146,
+      "l1_observed": 0.20759247329545483,
+      "bound_to_l1_ratio": 12.255213265640188,
+      "n_groups": 31
+    },
+    {
+      "layer": 8,
+      "epsilon": 1.0396792888641357,
+      "epsilon_over_lambda": 1.0396792888641357,
+      "bound": 2.0793585777282715,
+      "l1_observed": 0.19094436261042513,
+      "bound_to_l1_ratio": 10.889866290374279,
+      "n_groups": 18
+    },
+    {
+      "layer": 9,
+      "epsilon": 1.3052836656570435,
+      "epsilon_over_lambda": 1.3052836656570435,
+      "bound": 2.610567331314087,
+      "l1_observed": 0.19952576424970703,
+      "bound_to_l1_ratio": 13.083860829356126,
+      "n_groups": 36
+    },
+    {
+      "layer": 10,
+      "epsilon": 1.2644286155700684,
+      "epsilon_over_lambda": 1.2644286155700684,
+      "bound": 2.5288572311401367,
+      "l1_observed": 0.20366920059501867,
+      "bound_to_l1_ratio": 12.416493135693033,
+      "n_groups": 32
+    },
+    {
+      "layer": 11,
+      "epsilon": 1.3219013214111328,
+      "epsilon_over_lambda": 1.3219013214111328,
+      "bound": 2.6438026428222656,
+      "l1_observed": 0.22534850681840773,
+      "bound_to_l1_ratio": 11.73206195216868,
+      "n_groups": 38
+    },
+    {
+      "layer": 12,
+      "epsilon": 1.4145023822784424,
+      "epsilon_over_lambda": 1.4145023822784424,
+      "bound": 2.8290047645568848,
+      "l1_observed": 0.24696772546838405,
+      "bound_to_l1_ratio": 11.454957360082437,
+      "n_groups": 29
+    },
+    {
+      "layer": 13,
+      "epsilon": 1.7281110286712646,
+      "epsilon_over_lambda": 1.7281110286712646,
+      "bound": 3.4562220573425293,
+      "l1_observed": 0.22121552620345866,
+      "bound_to_l1_ratio": 15.623777031652546,
+      "n_groups": 33
+    },
+    {
+      "layer": 14,
+      "epsilon": 1.4360675811767578,
+      "epsilon_over_lambda": 1.4360675811767578,
+      "bound": 2.8721351623535156,
+      "l1_observed": 0.25497752604764246,
+      "bound_to_l1_ratio": 11.264267901857586,
+      "n_groups": 29
+    }
+  ],
+  "type_results": [
+    {
+      "layer": 0,
+      "l1_single": 0.14058469921788302,
+      "l1_type": 0.08819539430171645,
+      "l1_uniform": 0.27361502475105226,
+      "improvement_pct": 37.26529644237586,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 1,
+      "l1_single": 0.072356821567821,
+      "l1_type": 0.05027992960972126,
+      "l1_uniform": 0.18146029859781265,
+      "improvement_pct": 30.51114114708145,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 2,
+      "l1_single": 0.14078669235294328,
+      "l1_type": 0.06104670106492994,
+      "l1_uniform": 0.3030857862904668,
+      "improvement_pct": 56.638869736430955,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 3,
+      "l1_single": 0.16425045158514762,
+      "l1_type": 0.06515576117079375,
+      "l1_uniform": 0.26944237388670444,
+      "improvement_pct": 60.33145690499552,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 4,
+      "l1_single": 0.12023722879511543,
+      "l1_type": 0.0647880269335424,
+      "l1_uniform": 0.2812976539134979,
+      "improvement_pct": 46.11650020315973,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 5,
+      "l1_single": 0.10364017413714346,
+      "l1_type": 0.05773659676013371,
+      "l1_uniform": 0.30398811399936676,
+      "improvement_pct": 44.29129703725424,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 6,
+      "l1_single": 0.11666460633915943,
+      "l1_type": 0.049610680521002336,
+      "l1_uniform": 0.27446984639391303,
+      "improvement_pct": 57.47580857832963,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 7,
+      "l1_single": 0.16285883111883934,
+      "l1_type": 0.06890546117708064,
+      "l1_uniform": 0.326935654040426,
+      "improvement_pct": 57.69006770851757,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 8,
+      "l1_single": 0.24053198209133891,
+      "l1_type": 0.1458755300486811,
+      "l1_uniform": 0.39280887227505445,
+      "improvement_pct": 39.35295889538434,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 9,
+      "l1_single": 0.22476308649976,
+      "l1_type": 0.14252084799282483,
+      "l1_uniform": 0.3455973966047168,
+      "improvement_pct": 36.59063407060972,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 10,
+      "l1_single": 0.25106981672789563,
+      "l1_type": 0.16819461702015992,
+      "l1_uniform": 0.3215082730166614,
+      "improvement_pct": 33.00882630489757,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 11,
+      "l1_single": 0.24088112602401662,
+      "l1_type": 0.1565594427632409,
+      "l1_uniform": 0.32930978178046644,
+      "improvement_pct": 35.0055168923316,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 12,
+      "l1_single": 0.2761511452139394,
+      "l1_type": 0.20895800754612975,
+      "l1_uniform": 0.40078796725720167,
+      "improvement_pct": 24.332014852139714,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 13,
+      "l1_single": 0.310638883325686,
+      "l1_type": 0.22824792264552493,
+      "l1_uniform": 0.41240445571020246,
+      "improvement_pct": 26.523067491772807,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 14,
+      "l1_single": 0.30559715896746964,
+      "l1_type": 0.2638820163138937,
+      "l1_uniform": 0.3800379722379148,
+      "improvement_pct": 13.650369916566033,
+      "n_clusters_used": 4
+    },
+    {
+      "layer": 15,
+      "l1_single": 0.23894474406686456,
+      "l1_type": 0.21379312534999945,
+      "l1_uniform": 0.36834758752956986,
+      "improvement_pct": 10.526123441253374,
+      "n_clusters_used": 4
+    }
+  ]
+}

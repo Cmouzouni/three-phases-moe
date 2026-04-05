@@ -1,0 +1,93 @@
+{
+  "step5000-tokens20B": {
+    "mean": 15.0,
+    "median": 22.1,
+    "trimmed": 16.3,
+    "split_half": 14.3,
+    "split_half_rev": 20.9
+  },
+  "step10000-tokens41B": {
+    "mean": 11.9,
+    "median": 9.9,
+    "trimmed": 9.9,
+    "split_half": 14.2,
+    "split_half_rev": 14.2
+  },
+  "step25000-tokens104B": {
+    "mean": 32.9,
+    "median": 28.1,
+    "trimmed": 27.5,
+    "split_half": 31.6,
+    "split_half_rev": 33.5
+  },
+  "step35000-tokens146B": {
+    "mean": 37.3,
+    "median": 30.4,
+    "trimmed": 30.9,
+    "split_half": 36.2,
+    "split_half_rev": 38.0
+  },
+  "step50000-tokens209B": {
+    "mean": 35.3,
+    "median": 28.4,
+    "trimmed": 29.2,
+    "split_half": 34.1,
+    "split_half_rev": 36.3
+  },
+  "step100000-tokens419B": {
+    "mean": 29.82585627087864,
+    "median": 29.98894410662629,
+    "trimmed": 26.411514397106224,
+    "split_half": 34.40727847579012,
+    "split_half_rev": 32.41995251404831
+  },
+  "step200000-tokens838B": {
+    "mean": 26.077855513712656,
+    "median": 27.57131900659452,
+    "trimmed": 23.840985874885284,
+    "split_half": 28.09456833594806,
+    "split_half_rev": 29.729063086034202
+  },
+  "step300000-tokens1258B": {
+    "mean": 27.16303733389023,
+    "median": 27.684598379387005,
+    "trimmed": 25.179622890592945,
+    "split_half": 29.906393956717245,
+    "split_half_rev": 31.192326626573024
+  },
+  "step400000-tokens1677B": {
+    "mean": 26.51735338412558,
+    "median": 22.655411897243916,
+    "trimmed": 22.830650909336214,
+    "split_half": 27.24546257590821,
+    "split_half_rev": 29.76081967597714
+  },
+  "step500000-tokens2097B": {
+    "mean": 21.486662882956566,
+    "median": 22.20444734670859,
+    "trimmed": 19.788782160013714,
+    "split_half": 23.18811071555084,
+    "split_half_rev": 23.03894568688667
+  },
+  "step600000-tokens2516B": {
+    "mean": 20.776354925076284,
+    "median": 20.27932927372118,
+    "trimmed": 18.907018859746557,
+    "split_half": 23.38181055408115,
+    "split_half_rev": 25.29235477573833
+  },
+  "step750000-tokens3145B": {
+    "mean": 15.72644095045241,
+    "median": 17.176719813486947,
+    "trimmed": 14.963585170891683,
+    "split_half": 19.506818258070567,
+    "split_half_rev": 18.763782322661065
+  },
+  "step900000-tokens3774B": {
+    "mean": 14.349837226813055,
+    "median": 17.198589100904705,
+    "trimmed": 11.674016489892562,
+    "split_half": 17.623128284910468,
+    "split_half_rev": 16.71386895079695
+  }
+}

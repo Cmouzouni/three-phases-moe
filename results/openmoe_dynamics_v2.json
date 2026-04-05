@@ -1,0 +1,302 @@
+[
+  {
+    "checkpoint": "OrionZheng/openmoe-8b-200B",
+    "tokens_B": 200,
+    "n_tokens": 406,
+    "avg_gamma_eff": 0.01,
+    "avg_B0": 2.8559749126434326,
+    "avg_entropy": 0.9519616023296547,
+    "avg_maxvio": 1.5335002839565277,
+    "avg_gamma_c": 2.9481031356319303,
+    "layers_above_gc": 0,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 1.9095032215118408,
+        "gamma_c": 1.971100099625126,
+        "entropy": 0.9241845468026817,
+        "maxvio": 3.4922027587890625,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.492556095123291,
+        "gamma_c": 2.572961130449849,
+        "entropy": 0.9565973602871314,
+        "maxvio": 1.1398262977600098,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 0.01,
+        "B0": 3.4647557735443115,
+        "gamma_c": 3.5765220888199343,
+        "entropy": 0.9463698960056219,
+        "maxvio": 1.1144053936004639,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 3.557084560394287,
+        "gamma_c": 3.6718292236328125,
+        "entropy": 0.9806946062231833,
+        "maxvio": 0.3875666856765747,
+        "M": 32
+      }
+    ]
+  },
+  {
+    "checkpoint": "OrionZheng/openmoe-8b-400B",
+    "tokens_B": 400,
+    "n_tokens": 406,
+    "avg_gamma_eff": 0.01,
+    "avg_B0": 2.987265646457672,
+    "avg_entropy": 0.9254862146940019,
+    "avg_maxvio": 3.5646816194057465,
+    "avg_gamma_c": 3.0836290544079197,
+    "layers_above_gc": 0,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.0043952465057373,
+        "gamma_c": 2.0690531576833417,
+        "entropy": 0.8983094130150704,
+        "maxvio": 5.701657772064209,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.708113193511963,
+        "gamma_c": 2.795471683625252,
+        "entropy": 0.9358536384567836,
+        "maxvio": 2.490281820297241,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 0.01,
+        "B0": 3.4291024208068848,
+        "gamma_c": 3.5397186279296875,
+        "entropy": 0.8879552319164051,
+        "maxvio": 5.528692722320557,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 3.8074517250061035,
+        "gamma_c": 3.930272748393397,
+        "entropy": 0.9798265753877485,
+        "maxvio": 0.538094162940979,
+        "M": 32
+      }
+    ]
+  },
+  {
+    "checkpoint": "OrionZheng/openmoe-8b-600B",
+    "tokens_B": 600,
+    "n_tokens": 406,
+    "avg_gamma_eff": 0.01,
+    "avg_B0": 3.118639349937439,
+    "avg_entropy": 0.9254253156373314,
+    "avg_maxvio": 3.662662625312805,
+    "avg_gamma_c": 3.219240619290259,
+    "layers_above_gc": 0,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.300086736679077,
+        "gamma_c": 2.3742830830235637,
+        "entropy": 0.9067338111849342,
+        "maxvio": 4.945435047149658,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.492324113845825,
+        "gamma_c": 2.5727216659053678,
+        "entropy": 0.9146485903637613,
+        "maxvio": 4.249987602233887,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 0.01,
+        "B0": 3.492462158203125,
+        "gamma_c": 3.6051222278225805,
+        "entropy": 0.900630903629477,
+        "maxvio": 4.974079132080078,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 4.1896843910217285,
+        "gamma_c": 4.3248355004095265,
+        "entropy": 0.9796879573711531,
+        "maxvio": 0.48114871978759766,
+        "M": 32
+      }
+    ]
+  },
+  {
+    "checkpoint": "OrionZheng/openmoe-8b-800B",
+    "tokens_B": 800,
+    "n_tokens": 406,
+    "avg_gamma_eff": 3.268303466797513,
+    "avg_B0": 2.7225347757339478,
+    "avg_entropy": 0.9612034684355995,
+    "avg_maxvio": 1.3090838193893433,
+    "avg_gamma_c": 2.810358478176978,
+    "layers_above_gc": 1,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 1.815805435180664,
+        "gamma_c": 1.8743798040574597,
+        "entropy": 0.9502780297638284,
+        "maxvio": 1.4727818965911865,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 2.136911630630493,
+        "gamma_c": 2.2058442638766382,
+        "entropy": 0.9568550590911843,
+        "maxvio": 1.3810954093933105,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 13.043213867190053,
+        "B0": 2.678797960281372,
+        "gamma_c": 2.7652107977098033,
+        "entropy": 0.9603716227499063,
+        "maxvio": 1.4457945823669434,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 4.258624076843262,
+        "gamma_c": 4.395999047064012,
+        "entropy": 0.9773091621374791,
+        "maxvio": 0.9366633892059326,
+        "M": 32
+      }
+    ]
+  },
+  {
+    "checkpoint": "OrionZheng/openmoe-8b-1T",
+    "tokens_B": 1000,
+    "n_tokens": 406,
+    "avg_gamma_eff": 35.63506675757498,
+    "avg_B0": 2.0046023577451706,
+    "avg_entropy": 0.9694499677514108,
+    "avg_maxvio": 1.0045453906059265,
+    "avg_gamma_c": 2.0692669499304985,
+    "layers_above_gc": 1,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 0.7416608929634094,
+        "gamma_c": 0.7655854378977129,
+        "entropy": 0.9589504957092967,
+        "maxvio": 1.2224342823028564,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 0.8217679262161255,
+        "gamma_c": 0.8482765689972909,
+        "entropy": 0.9626151708269418,
+        "maxvio": 1.4516725540161133,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 142.51026703029993,
+        "B0": 2.2890708446502686,
+        "gamma_c": 2.3629118396389868,
+        "entropy": 0.9785713084156311,
+        "maxvio": 0.9915223121643066,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 4.165909767150879,
+        "gamma_c": 4.300293953188004,
+        "entropy": 0.9776628960537738,
+        "maxvio": 0.3525524139404297,
+        "M": 32
+      }
+    ]
+  },
+  {
+    "checkpoint": "OrionZheng/openmoe-8b",
+    "tokens_B": 1100,
+    "n_tokens": 406,
+    "avg_gamma_eff": 27.322521527934448,
+    "avg_B0": 1.7101727724075317,
+    "avg_entropy": 0.9687769824403195,
+    "avg_maxvio": 1.1155374944210052,
+    "avg_gamma_c": 1.7653396360335811,
+    "layers_above_gc": 1,
+    "n_layers": 4,
+    "per_layer": [
+      {
+        "layer": "model.layers.11.mlp",
+        "gamma_eff": 0.01,
+        "B0": 0.7271410226821899,
+        "gamma_c": 0.7505971847041961,
+        "entropy": 0.9614648132718506,
+        "maxvio": 1.1696562767028809,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.17.mlp",
+        "gamma_eff": 0.01,
+        "B0": 0.6569746732711792,
+        "gamma_c": 0.6781674046670237,
+        "entropy": 0.9651550794079441,
+        "maxvio": 1.456531286239624,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.23.mlp",
+        "gamma_eff": 109.26008611173779,
+        "B0": 1.3210229873657227,
+        "gamma_c": 1.3636366321194557,
+        "entropy": 0.9718796010566799,
+        "maxvio": 1.4804661273956299,
+        "M": 32
+      },
+      {
+        "layer": "model.layers.5.mlp",
+        "gamma_eff": 0.01,
+        "B0": 4.135552406311035,
+        "gamma_c": 4.268957322643649,
+        "entropy": 0.9766084360248036,
+        "maxvio": 0.35549628734588623,
+        "M": 32
+      }
+    ]
+  }
+]

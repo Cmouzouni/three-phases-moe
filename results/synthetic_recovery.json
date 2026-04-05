@@ -1,0 +1,110 @@
+[
+  {
+    "gamma_true": 5.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 8.79922543569107,
+    "error_pct": 75.98450871382141
+  },
+  {
+    "gamma_true": 5.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 5.399123135125903,
+    "error_pct": 7.982462702518056
+  },
+  {
+    "gamma_true": 5.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 11.233240329780276,
+    "error_pct": 124.66480659560553
+  },
+  {
+    "gamma_true": 10.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 6.353752638084484,
+    "error_pct": 36.46247361915516
+  },
+  {
+    "gamma_true": 10.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 11.233240329780276,
+    "error_pct": 12.332403297802763
+  },
+  {
+    "gamma_true": 10.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 18.30738280295368,
+    "error_pct": 83.07382802953678
+  },
+  {
+    "gamma_true": 15.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 18.30738280295368,
+    "error_pct": 22.04921868635786
+  },
+  {
+    "gamma_true": 15.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 19.86002532585912,
+    "error_pct": 32.4001688390608
+  },
+  {
+    "gamma_true": 15.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 25.353644939701113,
+    "error_pct": 69.02429959800742
+  },
+  {
+    "gamma_true": 20.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 13.219411484660288,
+    "error_pct": 33.90294257669856
+  },
+  {
+    "gamma_true": 20.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 16.87612475788147,
+    "error_pct": 15.619376210592648
+  },
+  {
+    "gamma_true": 20.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 18.30738280295368,
+    "error_pct": 8.463085985231604
+  },
+  {
+    "gamma_true": 30.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 21.54434690031882,
+    "error_pct": 28.185510332270596
+  },
+  {
+    "gamma_true": 30.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 35.11191734215131,
+    "error_pct": 17.039724473837694
+  },
+  {
+    "gamma_true": 30.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 19.86002532585912,
+    "error_pct": 33.7999155804696
+  },
+  {
+    "gamma_true": 40.0,
+    "q_noise": 0.0,
+    "gamma_fitted": 44.824468792893086,
+    "error_pct": 12.061171982232715
+  },
+  {
+    "gamma_true": 40.0,
+    "q_noise": 0.1,
+    "gamma_fitted": 35.11191734215131,
+    "error_pct": 12.22020664462173
+  },
+  {
+    "gamma_true": 40.0,
+    "q_noise": 0.3,
+    "gamma_fitted": 16.87612475788147,
+    "error_pct": 57.80968810529632
+  }
+]
