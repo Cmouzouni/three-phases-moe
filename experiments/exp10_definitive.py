@@ -153,6 +153,8 @@ CORPUS = [
     "The immune system provides multiple layers of defense against pathogens through innate immunity offering immediate non-specific protection and adaptive immunity developing targeted defenses.",
 ]
 
+# NOTE (paper v2, CHANGELOG): dividing q by mean|q| makes the fitted gamma depend on a common shift of the
+# gate logits (which routing ignores) and on their scale. Superseded by experiments/exp13_invariant_refit.py.
 def fit_gamma(observed_load, q, M_val, lam=1.0):
     q_norm = q / (np.abs(q).mean() + 1e-10)
     best = {"gamma": 0, "l1": np.inf, "mu": None}
@@ -177,6 +179,9 @@ def fit_temperature(observed_load, q):
     pred = scipy_softmax(q_norm / T_opt)
     return {"T": T_opt, "l1": res.fun, "mu": pred}
 
+# NOTE (paper v2, CHANGELOG §9): the cluster-weighted average below equals the mean router
+# probability over all tokens, i.e. the observed load of the split it is given. Called on split B,
+# its fit error is exactly 0 and its error on split C is the B-vs-C sampling floor, not a model.
 def fit_mixture_softmax(per_token_logits, observed_load, K_types=4):
     """Baseline 2: K-component mixture of softmaxes — same flexibility, no congestion."""
     kmeans = KMeans(n_clusters=K_types, random_state=42, n_init=3, max_iter=100)
@@ -326,6 +331,8 @@ def main():
         l1_mix_b = mix_fit["l1"]
         l1_mix_c = float(np.sum(np.abs(mix_fit["mu"] - load_c)))
 
+        # NOTE (paper v2, CHANGELOG §10): the comment below is inaccurate. fit_multitype_mfg takes
+        # per-cluster quality from logits_b (the fitting split B), not from split A.
         # --- Multi-type MFG (K=4, held-out q via per-cluster from split A) ---
         mt_fit = fit_multitype_mfg(logits_b, load_b, K_types=4)
         l1_mt_b = mt_fit["l1"]

@@ -23,6 +23,7 @@ REVISION = "step35000-tokens146B"
 M = 64; K = 8; L = 16
 N_BOOTSTRAP = 50
 
+# NOTE (paper v2, CHANGELOG §5): the comment below is wrong; 7 of the 50 texts differ from exp11b.
 # Same 50-text corpus as exp11b
 CORPUS = [
     "The theory of general relativity describes gravity as the curvature of spacetime caused by mass and energy.",
@@ -80,6 +81,8 @@ CORPUS = [
 
 def fit_gamma(observed_load, q, M_val, lam=1.0):
     """Fit congestion parameter γ by minimizing L1 residual."""
+    # NOTE (paper v2, CHANGELOG): dividing q by mean|q| makes the fitted gamma depend on a common shift of the
+    # gate logits (which routing ignores) and on their scale. Superseded by experiments/exp13_invariant_refit.py.
     q_norm = q / (np.abs(q).mean() + 1e-10)
     best_g, best_l1 = 0.01, np.inf
     for g in np.logspace(-2, 2.5, 60):

@@ -1,0 +1,10 @@
+{
+ "counterexample": {
+  "R(0)": 0.3480600041338754,
+  "R(1.5)": 0.3524223409255764,
+  "R(5)": 0.3222033540494919,
+  "local_minima": 2
+ },
+ "n_instances": 2000,
+ "multiple_local_minima": 43
+}

@@ -5,6 +5,9 @@ Plots gamma_eff vs training step with bootstrap CIs and phase annotations.
 Data source: OLMoE-1B-7B trajectory (20 checkpoints), Table 1.
 """
 
+# v1 SCRIPT, kept for reference. It hardcodes Table 1 instead of reading results/, mixes three
+# pipelines in one line, and plots the released model at a nudged step (1350K). v2 uses
+# figures/fig_dynamics_v2.py.
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")

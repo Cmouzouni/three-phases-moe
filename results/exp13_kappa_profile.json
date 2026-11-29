@@ -1,0 +1,2064 @@
+{
+ "meta": {
+  "source": "experiments/exp13_kappa_profile.py",
+  "cache": "results/exp13_logits",
+  "note": "tau grid 41 points on [0.6,1.6] + 18 ternary steps; one-step kappa grid [-20,20] step 1; equilibrium kappa in {0,0.25,0.5,1,2,5,10}; full corpus, no bootstrap"
+ },
+ "summary": {
+  "n_checkpoints": 14,
+  "n": 224,
+  "one_step_kappa_negative": 223,
+  "eq_kappa_positive": 24,
+  "eq_max_gain": 0.0019049403635263695,
+  "eq_cost_k10_range": [
+   -0.000847033913876305,
+   0.0310336945883245
+  ]
+ },
+ "checkpoints": {
+  "step5000-tokens20B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06544729105894073,
+    "l1_one_step_best": 0.04396549007952005,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0003669014105111279
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.14540031994283095,
+    "l1_one_step_best": 0.10277306198958978,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004243330794882205
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -6.0,
+    "l1_one_step_k0": 0.1378405361357362,
+    "l1_one_step_best": 0.13067538356215952,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.02072662712693868
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.24093545774138225,
+    "l1_one_step_best": 0.1680254863219625,
+    "kappa_eq": 0.5,
+    "eq_gain": 0.0001735947491572909,
+    "eq_cost_k10": 0.01382763515139035
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.21181142522188465,
+    "l1_one_step_best": 0.154813532839641,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.017572906652742443
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -11.0,
+    "l1_one_step_k0": 0.19360741393499886,
+    "l1_one_step_best": 0.15639687331594193,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.024653821797602504
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -19.0,
+    "l1_one_step_k0": 0.2909773171916328,
+    "l1_one_step_best": 0.22803848075271763,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005362544272921266
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -10.0,
+    "l1_one_step_k0": 0.20560598120445966,
+    "l1_one_step_best": 0.17790147358558106,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.023323364163646665
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -1.0,
+    "l1_one_step_k0": 0.18226082237478902,
+    "l1_one_step_best": 0.17902339721879534,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0310336945883245
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -10.0,
+    "l1_one_step_k0": 0.2131408749217789,
+    "l1_one_step_best": 0.17102662276249286,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.029228210674107358
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -16.0,
+    "l1_one_step_k0": 0.26249326323775657,
+    "l1_one_step_best": 0.18642443021725041,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.015874803010426985
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.2445882564796797,
+    "l1_one_step_best": 0.18417223459278914,
+    "kappa_eq": 2.0,
+    "eq_gain": 0.00020817419218149835,
+    "eq_cost_k10": 0.002000907115426942
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.24386127486614065,
+    "l1_one_step_best": 0.19034559130759465,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.0019049403635263695,
+    "eq_cost_k10": -0.000847033913876305
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.20579458436910475,
+    "l1_one_step_best": 0.16394160781761363,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.014231771852447672
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -13.0,
+    "l1_one_step_k0": 0.27658756865939726,
+    "l1_one_step_best": 0.23852998998290373,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.020951097950579756
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": 0.0,
+    "l1_one_step_k0": 0.2616671594917862,
+    "l1_one_step_best": 0.2616671594917862,
+    "kappa_eq": 0.25,
+    "eq_gain": 0.0011033781720882208,
+    "eq_cost_k10": 0.02761227029813068
+   }
+  ],
+  "step10000-tokens41B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.029149766069132686,
+    "l1_one_step_best": 0.01892159691341001,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0006823900004886488
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12787526242853123,
+    "l1_one_step_best": 0.08182561167405868,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0012299246266881392
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.125024335808045,
+    "l1_one_step_best": 0.08996144329102533,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.012787081859734761
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2090548791281547,
+    "l1_one_step_best": 0.14021745006242772,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.017454344302389513
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -19.0,
+    "l1_one_step_k0": 0.22095156255193887,
+    "l1_one_step_best": 0.1452940112861732,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.023674257216362682
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -10.0,
+    "l1_one_step_k0": 0.17703829609330712,
+    "l1_one_step_best": 0.14551413349470768,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.02603313512456562
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2699615211563332,
+    "l1_one_step_best": 0.19137931913540573,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010241605365283846
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -12.0,
+    "l1_one_step_k0": 0.15458965131667968,
+    "l1_one_step_best": 0.12278932415217578,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.02202221258769993
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -3.0,
+    "l1_one_step_k0": 0.1392485241754706,
+    "l1_one_step_best": 0.13471299511993576,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.029168333316767853
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -13.0,
+    "l1_one_step_k0": 0.1559144950476035,
+    "l1_one_step_best": 0.12755258511492523,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.021121938172111637
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.20469394235228378,
+    "l1_one_step_best": 0.14842416428583005,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010774334348107262
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -19.0,
+    "l1_one_step_k0": 0.18718639221111186,
+    "l1_one_step_best": 0.13978218690717115,
+    "kappa_eq": 1.0,
+    "eq_gain": 2.848706879873819e-05,
+    "eq_cost_k10": 0.005122628475423857
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.17883617947132516,
+    "l1_one_step_best": 0.14285843643649046,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004617220621871476
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -19.0,
+    "l1_one_step_k0": 0.16953829765745349,
+    "l1_one_step_best": 0.13026108915696186,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.013361843707060977
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.2331567348879482,
+    "l1_one_step_best": 0.18596111472747678,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.015062006284618207
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -4.0,
+    "l1_one_step_k0": 0.23580852173719632,
+    "l1_one_step_best": 0.2228594067613106,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.02123977302673699
+   }
+  ],
+  "step25000-tokens104B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.014466396556732953,
+    "l1_one_step_best": 0.007708173872967655,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0010642225618385046
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.051789112448723085,
+    "l1_one_step_best": 0.035515680801396374,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00021543296695177017
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06849096048584603,
+    "l1_one_step_best": 0.04284713120593352,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006508029221083178
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10981799005805028,
+    "l1_one_step_best": 0.0699485095414133,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00849834091436498
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1354289012998155,
+    "l1_one_step_best": 0.07530861602938047,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00755069796443239
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.11809472746533016,
+    "l1_one_step_best": 0.08053673549413176,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00906842844592294
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.30627574827630866,
+    "l1_one_step_best": 0.1502878835926958,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0036086445406930956
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09548077426794799,
+    "l1_one_step_best": 0.05196604905296373,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010029811354280826
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -17.0,
+    "l1_one_step_k0": 0.12810885203878317,
+    "l1_one_step_best": 0.10888277104541946,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.020487523018434678
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1266389273182834,
+    "l1_one_step_best": 0.07951680170504902,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.01090849406453101
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.17735455868019312,
+    "l1_one_step_best": 0.11555961603065465,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0035946065259789273
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.14911640793351644,
+    "l1_one_step_best": 0.11337856475735938,
+    "kappa_eq": 2.0,
+    "eq_gain": 6.426306439327734e-05,
+    "eq_cost_k10": 0.0014097216094484666
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -18.0,
+    "l1_one_step_k0": 0.12354746714374822,
+    "l1_one_step_best": 0.10552768480201591,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.0013512534052550207,
+    "eq_cost_k10": -1.2366182187598107e-05
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.19432925410200202,
+    "l1_one_step_best": 0.13107455170035132,
+    "kappa_eq": 2.0,
+    "eq_gain": 0.0005949233034542312,
+    "eq_cost_k10": 0.00443228570934448
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22285498214465477,
+    "l1_one_step_best": 0.15013323481367186,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.008186735362794628
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -11.0,
+    "l1_one_step_k0": 0.18294148956280293,
+    "l1_one_step_best": 0.1641984263315435,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.013551706695774296
+   }
+  ],
+  "step50000-tokens209B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.023581021330386583,
+    "l1_one_step_best": 0.013959261867283112,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004409058033507173
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.051999759480493804,
+    "l1_one_step_best": 0.03529762472252847,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0002816873075006804
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06135915760259814,
+    "l1_one_step_best": 0.03801272119043332,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004149576356891706
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09497597680534087,
+    "l1_one_step_best": 0.05531462818960537,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0052521701153420974
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09318562802985478,
+    "l1_one_step_best": 0.0557583282674647,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0035829687787764936
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08803099871465389,
+    "l1_one_step_best": 0.056459646407268575,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004740371309515157
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.28577173641660625,
+    "l1_one_step_best": 0.06979634156380576,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002415363389968228
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07848724759150655,
+    "l1_one_step_best": 0.03990232563002759,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.008256375640357944
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.17536500988871584,
+    "l1_one_step_best": 0.11058237657346547,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.015087924344990455
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12082473927499998,
+    "l1_one_step_best": 0.06758472280732217,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007164491002901785
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.17668076037656533,
+    "l1_one_step_best": 0.10780400836798601,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003522508915097977
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1431204109590259,
+    "l1_one_step_best": 0.1088036782280588,
+    "kappa_eq": 2.0,
+    "eq_gain": 1.5154688772611724e-05,
+    "eq_cost_k10": 0.002375139565242379
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.15282529487835658,
+    "l1_one_step_best": 0.11136801113164514,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.0002797651009157631,
+    "eq_cost_k10": -0.00016105107278829855
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22610793264644136,
+    "l1_one_step_best": 0.12238834418364572,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.0009059632715906762,
+    "eq_cost_k10": 0.0006979946128196357
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23999096645501466,
+    "l1_one_step_best": 0.13370081466151765,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006900308472785416
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.15696199173398434,
+    "l1_one_step_best": 0.12541459159616125,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007573218212497179
+   }
+  ],
+  "step100000-tokens419B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.03447954465551267,
+    "l1_one_step_best": 0.02415077612922482,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0040369525890709
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.0583153131088009,
+    "l1_one_step_best": 0.03983748000621096,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00023981020971877015
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06493415908064601,
+    "l1_one_step_best": 0.037310022542930754,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003722290314813803
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10601957332410224,
+    "l1_one_step_best": 0.05717260455236176,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002724257642875913
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08219749827910633,
+    "l1_one_step_best": 0.04713738209841235,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0034534425409628033
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07951736745074464,
+    "l1_one_step_best": 0.050515190966787,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0034840336432262198
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2627007050066106,
+    "l1_one_step_best": 0.06271742397152692,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00283217186093615
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13163799662294856,
+    "l1_one_step_best": 0.055416022923138394,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.008717707150682874
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.25816078438631457,
+    "l1_one_step_best": 0.08866520269241705,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.009561982457598373
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.11966106810080357,
+    "l1_one_step_best": 0.0676883073314826,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006329831080842341
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21335090650821217,
+    "l1_one_step_best": 0.11603895951207632,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002051928711725909
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1731337592833575,
+    "l1_one_step_best": 0.12612145205883937,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0014036847409610032
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21450094198556588,
+    "l1_one_step_best": 0.11908212395405021,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0015496356088057495
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2660962062378721,
+    "l1_one_step_best": 0.11517557680315837,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.000500568739585594,
+    "eq_cost_k10": -7.057434987484124e-05
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.27240522306829906,
+    "l1_one_step_best": 0.1425866855664823,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0020434061473492138
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.15671316472268526,
+    "l1_one_step_best": 0.12352935990006735,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006308655747996328
+   }
+  ],
+  "step200000-tokens838B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.050549674300044485,
+    "l1_one_step_best": 0.036419681705970236,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0020963834798211067
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04796804541248328,
+    "l1_one_step_best": 0.031788968687995245,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00043649845651779623
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06069206941174852,
+    "l1_one_step_best": 0.032603519337713924,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0032379025489991872
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12457100142805029,
+    "l1_one_step_best": 0.057126975977092695,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.001669523637288936
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09310203557861785,
+    "l1_one_step_best": 0.05396544131450837,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0017320924629673634
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06361943211523874,
+    "l1_one_step_best": 0.04137512154192532,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003427719934832152
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13256364145977317,
+    "l1_one_step_best": 0.08412674287231964,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0020874156315005
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.16489528814736218,
+    "l1_one_step_best": 0.08945033885363737,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0038650420450637435
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22184845652421803,
+    "l1_one_step_best": 0.1308166339964934,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010277986239458359
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1493469656467056,
+    "l1_one_step_best": 0.09876936703572312,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0032559895198132904
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21382271371479153,
+    "l1_one_step_best": 0.13263559665980962,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0006625542408053298
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1888055793964809,
+    "l1_one_step_best": 0.1405821237035501,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0041889761946236614
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.19331273002388133,
+    "l1_one_step_best": 0.14475898466759518,
+    "kappa_eq": 0.5,
+    "eq_gain": 1.0948109267244766e-05,
+    "eq_cost_k10": 0.0019062858753313983
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22855163242688364,
+    "l1_one_step_best": 0.1496445000236873,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0038065823341275062
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23628734164498585,
+    "l1_one_step_best": 0.15481202945289857,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0052021286595223815
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.15735752464138955,
+    "l1_one_step_best": 0.1267788840767788,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007983880613618682
+   }
+  ],
+  "step300000-tokens1258B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05452248540201399,
+    "l1_one_step_best": 0.03982137302927086,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0012379143360428946
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04724607316064352,
+    "l1_one_step_best": 0.030666546175058155,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0004915606503406861
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07293873198320228,
+    "l1_one_step_best": 0.033830554624445924,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003948405121238563
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1340917338790494,
+    "l1_one_step_best": 0.062458527734132824,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0005884186481983911
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.061222459340668625,
+    "l1_one_step_best": 0.03659356882868944,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0020837322107378903
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05799466185976287,
+    "l1_one_step_best": 0.03746983986487303,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0037277047256994086
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.0904568334419012,
+    "l1_one_step_best": 0.0578068626570253,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00305851987949661
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13859974449168155,
+    "l1_one_step_best": 0.08306524082977831,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00382337579858244
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22216340494153697,
+    "l1_one_step_best": 0.12994919678281466,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.01062690823990664
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1523411820491837,
+    "l1_one_step_best": 0.10185913111533845,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003981926168476813
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21229322080873791,
+    "l1_one_step_best": 0.13309038531318051,
+    "kappa_eq": 5.0,
+    "eq_gain": 6.913835501193288e-05,
+    "eq_cost_k10": 8.260063692974717e-05
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.20631378909656592,
+    "l1_one_step_best": 0.15216521240823966,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004986314328488145
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.19033938008979479,
+    "l1_one_step_best": 0.14507674948696642,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0022850865577681567
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23114831412370046,
+    "l1_one_step_best": 0.154541709630721,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003824355111778255
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2374055330205875,
+    "l1_one_step_best": 0.158603137315594,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005701429702679617
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -14.0,
+    "l1_one_step_k0": 0.1622655519967308,
+    "l1_one_step_best": 0.1264111501820645,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005845667041940589
+   }
+  ],
+  "step400000-tokens1677B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.060251644421571576,
+    "l1_one_step_best": 0.04151620435979374,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0017732712421399677
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04473268919081841,
+    "l1_one_step_best": 0.029978471977811384,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0001684286490754583
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08928813183568902,
+    "l1_one_step_best": 0.037849547917423586,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003157968134833697
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.136812658748545,
+    "l1_one_step_best": 0.05983564419490006,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0006060197453987004
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05742900311753797,
+    "l1_one_step_best": 0.034227340671957346,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.001829103135483949
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05619707598658072,
+    "l1_one_step_best": 0.03518362518609676,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0037741147024898253
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07290238901176845,
+    "l1_one_step_best": 0.046763990843175604,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0029132451892440736
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.11470146996640387,
+    "l1_one_step_best": 0.07141885752829048,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003844767286560219
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22315489361474822,
+    "l1_one_step_best": 0.12662220515305744,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010629242091242497
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.15560045123548316,
+    "l1_one_step_best": 0.10369030928821459,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0045953934362090165
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21663451061080846,
+    "l1_one_step_best": 0.13541655244238596,
+    "kappa_eq": 2.0,
+    "eq_gain": 0.00013179331863594212,
+    "eq_cost_k10": 0.0001933027178048219
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21508736505750647,
+    "l1_one_step_best": 0.1576172423111924,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005246640135281366
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.19746439672533403,
+    "l1_one_step_best": 0.15076853250561867,
+    "kappa_eq": 2.0,
+    "eq_gain": 8.639302466542653e-05,
+    "eq_cost_k10": 0.0013564750395287928
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23762602897695292,
+    "l1_one_step_best": 0.15931804886749146,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003552522149918025
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2483637238194831,
+    "l1_one_step_best": 0.16565235765590272,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005145487745692817
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -14.0,
+    "l1_one_step_k0": 0.1613040568859289,
+    "l1_one_step_best": 0.12924090535495986,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007327942937819909
+   }
+  ],
+  "step500000-tokens2097B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.0724415914266753,
+    "l1_one_step_best": 0.048957965792439884,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0016907936124689743
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04613597978926785,
+    "l1_one_step_best": 0.030282142793611837,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0004019688983205455
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10143590547372568,
+    "l1_one_step_best": 0.036394823406484665,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0032716024295493112
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1402800594616324,
+    "l1_one_step_best": 0.06092586670737242,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0019304120669488278
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05838968552814614,
+    "l1_one_step_best": 0.03188056310485782,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002957635256552932
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.054899382332622176,
+    "l1_one_step_best": 0.03300619781826826,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0041007550240603485
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07274924750347761,
+    "l1_one_step_best": 0.04581268229531081,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002813312577243085
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10516623626889089,
+    "l1_one_step_best": 0.06571847257554117,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002992152786512922
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2243678415452438,
+    "l1_one_step_best": 0.12732718792082293,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0108679029008798
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.15586126271158104,
+    "l1_one_step_best": 0.10492268311207406,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004685493279768055
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2163341606145427,
+    "l1_one_step_best": 0.13562971938501237,
+    "kappa_eq": 1.0,
+    "eq_gain": 1.660094720978833e-05,
+    "eq_cost_k10": 0.00033179573878150403
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.21493270472056297,
+    "l1_one_step_best": 0.15965768092678256,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004195237386981521
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.202238151248664,
+    "l1_one_step_best": 0.15316181264818232,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0026166286712574482
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23972497314787847,
+    "l1_one_step_best": 0.16240124202150286,
+    "kappa_eq": 1.0,
+    "eq_gain": 1.9399809565640025e-05,
+    "eq_cost_k10": 0.0027470989888448982
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.24647311291729196,
+    "l1_one_step_best": 0.16665609493501174,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004908328369265913
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.16579105934708877,
+    "l1_one_step_best": 0.12918779526606822,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007782374863108649
+   }
+  ],
+  "step600000-tokens2516B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07323153448843348,
+    "l1_one_step_best": 0.04900881301357227,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0031803789704002716
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04679263711583122,
+    "l1_one_step_best": 0.030713353130128927,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0004469619618614057
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10504181233607474,
+    "l1_one_step_best": 0.033625474267718766,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004738224586244066
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13712979620079283,
+    "l1_one_step_best": 0.06565468053827808,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0020813564065764456
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05881479971227609,
+    "l1_one_step_best": 0.033565728983798365,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0026458309655224624
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.055328712584268996,
+    "l1_one_step_best": 0.0326605943020866,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004462187004408688
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07233710124223164,
+    "l1_one_step_best": 0.0437424269861071,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004320065940164958
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.10781848264679342,
+    "l1_one_step_best": 0.06879185122652764,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0032540601255057616
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22022581341628716,
+    "l1_one_step_best": 0.1250468484473269,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.010543580858488222
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.16834618657570632,
+    "l1_one_step_best": 0.1111056416885962,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00498357256160864
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22513450605011678,
+    "l1_one_step_best": 0.14074133528799254,
+    "kappa_eq": 2.0,
+    "eq_gain": 6.329872236696121e-05,
+    "eq_cost_k10": 0.00014788756510328294
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22569878776495647,
+    "l1_one_step_best": 0.1670203608446372,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004283865930524572
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2081970095582717,
+    "l1_one_step_best": 0.15591230870567768,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003531194068633531
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.24679148514074944,
+    "l1_one_step_best": 0.16655795418825114,
+    "kappa_eq": 0.5,
+    "eq_gain": 3.0920916293808443e-06,
+    "eq_cost_k10": 0.002735644228446049
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2543583713901092,
+    "l1_one_step_best": 0.17179559678879286,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004295852066966144
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -15.0,
+    "l1_one_step_k0": 0.17076662271788992,
+    "l1_one_step_best": 0.1338567558294203,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.009111817857642757
+   }
+  ],
+  "step750000-tokens3145B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08293159569693433,
+    "l1_one_step_best": 0.05413760014668718,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002913814928546324
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.04543574274206645,
+    "l1_one_step_best": 0.030056640617211798,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0009703038173837497
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.11566896153239625,
+    "l1_one_step_best": 0.0320559656610779,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004856734632497625
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13588816969546325,
+    "l1_one_step_best": 0.06849950633485064,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002796982681842697
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07359765322924655,
+    "l1_one_step_best": 0.04169412445508976,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0030643462461635573
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.061287575167254346,
+    "l1_one_step_best": 0.03545776502194388,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004654362092323852
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07808560959469754,
+    "l1_one_step_best": 0.044590748667485455,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005323372415764888
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1174495290003413,
+    "l1_one_step_best": 0.07349535210117122,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0033173362195672434
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22121561114336036,
+    "l1_one_step_best": 0.12486662304852038,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.01083831992728243
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.18916460559568743,
+    "l1_one_step_best": 0.1220301053464915,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004334293394330696
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22584813622119748,
+    "l1_one_step_best": 0.1455929435649974,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.00045704889628861434,
+    "eq_cost_k10": -0.0004092245764047431
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23453637969572466,
+    "l1_one_step_best": 0.17337238622282963,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003293183205589467
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22004499130907046,
+    "l1_one_step_best": 0.16634277258947155,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004287785915269182
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.25447451048559855,
+    "l1_one_step_best": 0.17316493077525427,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005073512061327112
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2639634525224952,
+    "l1_one_step_best": 0.1789346539454055,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003370098551345624
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -13.0,
+    "l1_one_step_k0": 0.17306343598860455,
+    "l1_one_step_best": 0.13132792424635092,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007614410933159593
+   }
+  ],
+  "step900000-tokens3774B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09172320330402611,
+    "l1_one_step_best": 0.05848812788483322,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004450090916316235
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.048967631068937506,
+    "l1_one_step_best": 0.03221312831604267,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0005468229427782814
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.11849093986816822,
+    "l1_one_step_best": 0.03590093443809665,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004849959941681289
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13555829025279456,
+    "l1_one_step_best": 0.07673265858289711,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004635461652373107
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.07677543605153671,
+    "l1_one_step_best": 0.04369031097657659,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004210470343194522
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.06610094450458176,
+    "l1_one_step_best": 0.040410156136350614,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0043060636230644045
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08267058050180519,
+    "l1_one_step_best": 0.047023423983077996,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006215430298886729
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12097047077355749,
+    "l1_one_step_best": 0.07788963360366771,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003639427187544564
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22205414386421873,
+    "l1_one_step_best": 0.12859830252724955,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.011408433275030272
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.20152539198520522,
+    "l1_one_step_best": 0.12737319102533967,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004242816055137072
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23531741047504948,
+    "l1_one_step_best": 0.15151799372141478,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.00037409167561675005,
+    "eq_cost_k10": -0.00012701933642705887
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2383981629184994,
+    "l1_one_step_best": 0.18046301364705078,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0024280214901046815
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.23464507912200366,
+    "l1_one_step_best": 0.17225720344777096,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005052569470774204
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2684714811149749,
+    "l1_one_step_best": 0.18315368487255904,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005779020483323627
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2727014391912528,
+    "l1_one_step_best": 0.18957262131159852,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004280390238096565
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -13.0,
+    "l1_one_step_k0": 0.1857998386488684,
+    "l1_one_step_best": 0.14317045673835854,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00902449470442962
+   }
+  ],
+  "step1220000-tokens5117B": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12395166653360078,
+    "l1_one_step_best": 0.07472392786705072,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.00404171635867305
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.05950369792091478,
+    "l1_one_step_best": 0.03794213271182209,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002009047278645877
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13107824652650807,
+    "l1_one_step_best": 0.04932661881195109,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006110035685945314
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1410920970243466,
+    "l1_one_step_best": 0.0889405886119235,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005900151008254334
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09261649729374705,
+    "l1_one_step_best": 0.05276667502235992,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004845333771892266
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08208524684846585,
+    "l1_one_step_best": 0.0493546517001774,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005165764215476515
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09666939138843927,
+    "l1_one_step_best": 0.054769329712211746,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007533432678028182
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.14426951182456219,
+    "l1_one_step_best": 0.09535460565409148,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0036502619965969596
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.24196620047417125,
+    "l1_one_step_best": 0.14372187315979493,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.012883051906709048
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.22738491335652883,
+    "l1_one_step_best": 0.14364641096421643,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0044278498682254475
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2593455556077236,
+    "l1_one_step_best": 0.1680808845985714,
+    "kappa_eq": 10.0,
+    "eq_gain": 0.0005457987765974948,
+    "eq_cost_k10": -0.0005457987765974948
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.25251315342444774,
+    "l1_one_step_best": 0.19472620379143404,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0025060348403440624
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2515148326943091,
+    "l1_one_step_best": 0.18663469680890615,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006948567867309352
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.28710952875959705,
+    "l1_one_step_best": 0.19566254246073247,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006518823983348243
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.28844146668571935,
+    "l1_one_step_best": 0.20260944880236686,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005332051098796864
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -11.0,
+    "l1_one_step_k0": 0.19622841601884125,
+    "l1_one_step_best": 0.1496305777624516,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.008288787809836357
+   }
+  ],
+  "main": [
+   {
+    "layer": 0,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.12873757144466141,
+    "l1_one_step_best": 0.0783161813087517,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0037313258453644527
+   },
+   {
+    "layer": 1,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.060375761994902945,
+    "l1_one_step_best": 0.039444751254495036,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.002210181295973647
+   },
+   {
+    "layer": 2,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.13391108515937142,
+    "l1_one_step_best": 0.049945730509897424,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006225917811080672
+   },
+   {
+    "layer": 3,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.14504633009761714,
+    "l1_one_step_best": 0.09079455826497286,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006338657977396189
+   },
+   {
+    "layer": 4,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09323450962416373,
+    "l1_one_step_best": 0.053077062027971744,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.004677675057796871
+   },
+   {
+    "layer": 5,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.08503731521711565,
+    "l1_one_step_best": 0.05082248559345988,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005682547046707828
+   },
+   {
+    "layer": 6,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.09752330515538506,
+    "l1_one_step_best": 0.056432275855056856,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.007954980028403738
+   },
+   {
+    "layer": 7,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.1469774461602666,
+    "l1_one_step_best": 0.09681510827680902,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003871420154763716
+   },
+   {
+    "layer": 8,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.24481602283044623,
+    "l1_one_step_best": 0.1427331522460475,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.013541250892424084
+   },
+   {
+    "layer": 9,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2299764911728009,
+    "l1_one_step_best": 0.14590417973753336,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.003183512846299308
+   },
+   {
+    "layer": 10,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.26250309985307774,
+    "l1_one_step_best": 0.17041530493297985,
+    "kappa_eq": 5.0,
+    "eq_gain": 0.0007845810381930107,
+    "eq_cost_k10": -0.00047224861185157785
+   },
+   {
+    "layer": 11,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2554777972882085,
+    "l1_one_step_best": 0.19748930264805473,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.0021046985720581946
+   },
+   {
+    "layer": 12,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.254308451671925,
+    "l1_one_step_best": 0.18532415079487355,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.009374257978936484
+   },
+   {
+    "layer": 13,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.29223598968909037,
+    "l1_one_step_best": 0.1969287144782273,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.006330240826479594
+   },
+   {
+    "layer": 14,
+    "kappa_one_step_unconstrained": -20.0,
+    "l1_one_step_k0": 0.2918120446276752,
+    "l1_one_step_best": 0.20588896738910506,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.005748990442414392
+   },
+   {
+    "layer": 15,
+    "kappa_one_step_unconstrained": -10.0,
+    "l1_one_step_k0": 0.1988687114446273,
+    "l1_one_step_best": 0.15164485768179872,
+    "kappa_eq": 0.0,
+    "eq_gain": 0.0,
+    "eq_cost_k10": 0.008869251724100802
+   }
+  ]
+ }
+}

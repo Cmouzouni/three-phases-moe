@@ -1,107 +1,71 @@
-# Three Phases of Expert Routing
+# Congestion or Temperature?
 
 Code and data for the paper:
 
-> **Three Phases of Expert Routing: How Load Balance Evolves During Mixture-of-Experts Training**
-> Charafeddine Mouzouni. April 2026.
+> **Congestion or Temperature? Expert Routing as a Mean-Field Game, Tested Across Mixture-of-Experts Training**
+> Charafeddine Mouzouni. April 2026; revised November 2026 (v2). arXiv:2604.04230.
+
+> **Note on v2.** Version 1 was titled *Three Phases of Expert Routing* and reported that the congestion coefficient of OLMoE-1B-7B rises from 14 to 36–39 and then relaxes from 27 to 9 during training. That trajectory came from an estimator that is not invariant to a common shift of the gate logits. It is withdrawn, together with every result derived from the same estimator. See [CHANGELOG-v2.md](CHANGELOG-v2.md).
 
 ## Summary
 
-We model MoE token routing as a congestion game and track the effective congestion parameter across training. The trajectory reveals three phases: **surge** (the router learns to balance), **stabilization** (experts specialize under steady balance), and **relaxation** (the router trades balance for quality). This non-monotone trajectory is invisible to analysis of converged models.
+We model MoE routing as a mean-field congestion game and fit it to 14 public training checkpoints of OLMoE-1B-7B.
+
+- **Confounded parameters.** Near balanced load, the game's equilibrium agrees to first order with softmax routing at temperature λ + γ/M.
+- **No use for congestion in the data.** With a temperature fitted alongside γ, no positive congestion improves the L1 fit by more than 0.002: the constrained fit returns γ = 0 in 223 of 224 layer-checkpoints. This is a boundary solution, so congestion is not identified, which is different from showing it absent.
+- **What training changes.** The effective temperature that maps mean gate logits to loads falls from 0.95 to 0.90 by step 25K, then rises to 1.08 at the released model (inverse temperature 1.05 → 1.11 → 0.92). Dispatch balance barely moves.
 
 ## Repository structure
 
 ```
-moe/                  Core MFG solver library
-  params.py           MoE-MFG parameter definitions
-  solver.py           Policy iteration solver
-  theory.py           Analytical formulas (anti-concentration, gamma_c)
-  costs.py            Cost structure definitions
-
-experiments/          Experiment scripts (each is self-contained)
-  exp8_*              Effective congestion decomposition
-  exp9_*              Per-token analysis, continuation spread, multi-type MFG
-  exp10_*             Static validation (119 texts, three-way split)
-  exp10b_*            Clustering vs game structure ablation
-  exp11b_*            Training dynamics with bootstrap CIs (14 checkpoints)
-  exp11c_*            Bootstrap CIs at step 35K (surge peak)
-  exp12_*             Quality estimator robustness
-  aws_*               Scripts run on GPU instances (OLMoE dense, OpenMoE, robustness)
-
-results/              Cached experiment outputs (JSON)
-  exp11b_dynamics_scaled.json    OLMoE 14-checkpoint trajectory with bootstrap CIs
-  exp11c_bootstrap_35k.json      Step 35K bootstrap CIs
-  olmoe_dense_results.json       6 dense surge checkpoints + 7 annealing
-  openmoe_dynamics_v2.json       OpenMoE-8B 6-checkpoint dynamics
-  exp10_definitive.json          Static analysis (Tables 2-4 in paper)
-  exp10b_cluster_baselines.json  Clustering ablation
-  exp12_quality_robustness.json  Quality estimator robustness (Figure 2)
-  exp8_effective_congestion.json Decomposition (Table 5)
-  exp9_per_token_analysis.json   Continuation spread + multi-type
-  exp4_scaled_validation.json    Intermediate data for exp8/exp9
-  exp3b_multi_model.json         Cross-architecture scope (Table 6)
-  synthetic_recovery.json        Identification validation
-  k_type_ablation.json           K=2,4,8 cluster count robustness
-
-figures/              Figure generation scripts
-paper/                LaTeX source and compiled figures
+moe/                      Core solver library (equilibrium, theory)
+experiments/
+  exp13_extract_logits.py      Per-token gate logits for the 14 checkpoints (needs the HF model cache)
+  exp13_invariant_refit.py     Shift-invariant fits: raw-logit equilibrium, one-step residual, temperature, joint
+  exp13_synthetic_recovery.py  Synthetic recovery test (generator included)
+  exp13_routing_stats.py       Routing statistics (dispatch entropy, max-violation, logit spreads)
+  exp13_static_main_cache.py   Held-out comparison at convergence, from cached logits
+  exp13_static_check.py        Same on the 119-text corpus; needs the released model and was not run for v2 (the paper uses exp13_static_main_cache)
+  exp13_kappa_profile.py       Is congestion identified once a temperature is free? (constrained/unconstrained joint fits)
+  exp13_prop23_check.py        Numerical check of Proposition 2.3 (congestion vs temperature)
+  exp13_unimodality.py         Non-unimodality of the one-step residual (Theorem 3.2(iii))
+  exp3b..exp12, aws_*          v1 scripts. SUPERSEDED: they use the normalised estimator q/mean|q|.
+results/
+  exp13_*.json                 v2 results
+  exp13_logits/                Cached per-token gate logits of the 14 checkpoints (20 MB): reproduces v2 without running the model
+  (other files)                v1 results, kept for reference
+figures/fig_dynamics_v3.py     Figure 1 of v2 (the other figure scripts are v1)
+paper/                         LaTeX source, figure, arXiv tarball; v1 PDF kept as main_v1_backup.pdf
 ```
 
-## Models used
+## Reproducing v2
 
-| Model | HuggingFace | M | K | Checkpoints |
-|-------|------------|---|---|-------------|
-| OLMoE-1B-7B | `allenai/OLMoE-1B-7B-0924` | 64 | 8 | 20 (14 coarse + 6 dense) |
-| OpenMoE-8B | `OrionZheng/openmoe-8b` | 32 | 2 | 6 |
-
-## Reproducing results
-
-### Requirements
+The cached gate logits are in `results/exp13_logits/`, so the model is needed only to re-extract them.
 
 ```bash
-pip install torch transformers scipy numpy scikit-learn sentencepiece protobuf matplotlib
-```
-
-### Running experiments
-
-Each experiment script is self-contained. From the repository root:
-
-```bash
-# Static analysis (Table 2, 3, 4 in paper) — ~30 min on CPU
-python -m experiments.exp10_definitive
-
-# Training dynamics with bootstrap CIs (Table 1) — ~3 hours on CPU
-python -m experiments.exp11b_dynamics_scaled
-
-# Quality estimator robustness (Figure 2) — ~25 min on GPU
-python experiments/aws_quality_robustness.py
-
-# Clustering ablation — ~45 min on CPU
-python -m experiments.exp10b_cluster_baselines
-```
-
-GPU scripts (`aws_*.py`) are standalone and do not import from `moe/`. They can be run directly on any machine with PyTorch and Transformers installed.
-
-### Generating figures
-
-```bash
-python figures/fig_dynamics.py    # Figure 1: three-phase trajectory
-python figures/fig_robustness.py  # Figure 2: quality estimator robustness
-```
-
-### Compiling the paper
-
-```bash
+pip install torch transformers accelerate numpy scipy matplotlib scikit-learn tqdm
+# optional, re-extract the logits (~5 min per checkpoint on CPU, downloads the 14 OLMoE checkpoints):
+# python -m experiments.exp13_extract_logits results/exp13_logits
+python -m experiments.exp13_invariant_refit results/exp13_logits      # Table 2
+python -m experiments.exp13_synthetic_recovery                         # Table 1
+python -m experiments.exp13_routing_stats results/exp13_logits         # Section 4.4, Figure 1c
+python -m experiments.exp13_kappa_profile results/exp13_logits        # Section 4.2, identifiability (~1 h)
+python -m experiments.exp13_static_main_cache results/exp13_logits     # Table 3
+python -m experiments.exp13_prop23_check                               # Proposition 2.3, numerical check
+python -m experiments.exp13_unimodality                                # Theorem 3.2(iii)
+python figures/fig_dynamics_v3.py                                      # Figure 1
 cd paper && pdflatex main.tex && pdflatex main.tex
 ```
+
+**Before fitting a model to router outputs**, check the estimator against the router's symmetries. Add a constant to every gate logit and refit: routing does not change, so the estimate should not either.
 
 ## Citation
 
 ```bibtex
-@article{mouzouni2026threephases,
-  title={Three Phases of Expert Routing: How Load Balance Evolves During Mixture-of-Experts Training},
+@article{mouzouni2026congestion,
+  title={Congestion or Temperature? Expert Routing as a Mean-Field Game, Tested Across Mixture-of-Experts Training},
   author={Mouzouni, Charafeddine},
-  journal={arXiv preprint},
+  journal={arXiv preprint arXiv:2604.04230},
   year={2026}
 }
 ```

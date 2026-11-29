@@ -16,3 +16,6 @@ venv/
 !paper/*.pdf
 *.synctex.gz
 .ipynb_checkpoints/
+cache_local/
+STATUS-PAUSE.md
+PUSH-PLAN.md

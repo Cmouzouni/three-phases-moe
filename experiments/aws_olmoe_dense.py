@@ -39,6 +39,8 @@ CORPUS = [
 ]
 
 def fit_gamma(load, q, M_val, lam=1.0):
+    # NOTE (paper v2, CHANGELOG): dividing q by mean|q| makes the fitted gamma depend on a common shift of the
+    # gate logits (which routing ignores) and on their scale. Superseded by experiments/exp13_invariant_refit.py.
     q_n = q / (np.abs(q).mean() + 1e-10)
     best_g, best_l1 = 0.01, np.inf
     for g in np.logspace(-2, 2.5, 40):

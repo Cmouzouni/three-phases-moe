@@ -31,6 +31,8 @@ def main():
     alpha_config = 0.01  # OLMoE's router_aux_loss_coef
     # Typical batch size during training (not our inference batch)
     # OLMoE was trained with batch sizes of 4096 tokens per batch
+    # SUPERSEDED (paper v2, CHANGELOG §1): N_train is a hardcoded assumption, and gamma_explicit = alpha*N
+    # is one of two conventions (the paper used alpha*M); the decomposition is withdrawn in v2.
     N_train = 4096
     gamma_explicit = alpha_config * N_train
 

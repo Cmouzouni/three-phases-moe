@@ -99,6 +99,8 @@ def fit_gamma(observed_load, q, M, lam=1.0):
     """Fit congestion parameter γ by minimizing L1 residual."""
     q_norm = q / (np.abs(q).mean() + 1e-10)
     best_g, best_l1 = 0.01, np.inf
+    # NOTE (paper v2, CHANGELOG): the released results/openmoe_dynamics_v2.json values (13.04, 109.26, 142.51) lie on
+    # a 40-point grid, so that file was not produced with this 50-point setting. Same q/mean|q| normalisation as exp11b.
     for g in np.logspace(-2, 2.5, 50):
         # Solve self-consistent equilibrium via iteration
         mu = np.ones(M) / M

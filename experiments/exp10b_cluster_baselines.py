@@ -154,6 +154,8 @@ CORPUS = [
 
 def fit_temperature(observed_load, q):
     """Fit softmax(q/T) — no game structure."""
+    # NOTE (paper v2, CHANGELOG): dividing q by mean|q| makes the fitted gamma depend on a common shift of the
+    # gate logits (which routing ignores) and on their scale. Superseded by experiments/exp13_invariant_refit.py.
     q_norm = q / (np.abs(q).mean() + 1e-10)
     def obj(log_T):
         T = np.exp(log_T)

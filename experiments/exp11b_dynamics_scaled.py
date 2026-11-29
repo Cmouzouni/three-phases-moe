@@ -95,6 +95,8 @@ CORPUS = [
 ]
 
 
+# NOTE (paper v2, CHANGELOG): dividing q by mean|q| makes the fitted gamma depend on a common shift of the
+# gate logits (which routing ignores) and on their scale. Superseded by experiments/exp13_invariant_refit.py.
 def fit_gamma_fast(observed_load, q, M_val, lam=1.0):
     q_norm = q / (np.abs(q).mean() + 1e-10)
     best_g, best_l1 = 0.01, np.inf
